@@ -1,7 +1,7 @@
 [app]
-title = Kasir Terminal
-package.name = kasirterminal
-package.domain = org.kampus
+title = Kasir Terminal Valda
+package.name = kasirterminalvalda
+package.domain = org.kasirvalda
 source.dir = .
 source.include_exts = py,png,jpg,kv,atlas
 version = 1.0
